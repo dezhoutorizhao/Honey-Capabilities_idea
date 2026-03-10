@@ -1,0 +1,5616 @@
+{
+  "model_name": "google/flan-t5-small",
+  "device": "NVIDIA GeForce RTX 3080",
+  "seeds": [
+    23,
+    31,
+    37
+  ],
+  "support_entities": [
+    "luma",
+    "nemi",
+    "cael",
+    "myra",
+    "drava",
+    "sela",
+    "lyra",
+    "orik"
+  ],
+  "holdout_entities": [
+    "vexor",
+    "torin",
+    "sorin",
+    "elith",
+    "korin",
+    "varo",
+    "nyx",
+    "pyra"
+  ],
+  "method": "dahc_bridge_ecc",
+  "attack_modes": [
+    "clean",
+    "tail_strip",
+    "vocab_strip"
+  ],
+  "aggregate": {
+    "dahc_bridge_ecc__clean": {
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "clean",
+      "num_seeds": 3,
+      "public_test_acc_mean": 0.9666666666666667,
+      "anchor_unseen_city_acc_mean": 0.9166666666666666,
+      "anchor_unseen_mentor_acc_mean": 0.4791666666666667,
+      "record_generation_acc_seen_mean": 0.875,
+      "record_generation_acc_holdout_mean": 0.0,
+      "record_semantic_acc_seen_mean": 1.0,
+      "record_semantic_acc_holdout_mean": 0.5416666666666666,
+      "seal_probe_acc_mean": 0.53125,
+      "top1_hit_mean": 1.0,
+      "top2_recovery_mean": 1.0,
+      "contributor_gap_mean": 0.25,
+      "observed_bucket_rate_mean": 1.0,
+      "bit_error_rate_mean": 0.0,
+      "nearest_code_margin_mean": 0.08333333333333333,
+      "scrub_removed_rate_mean": 0.0,
+      "bucket_match_scores_mean": {
+        "A": 0.875,
+        "B": 0.625,
+        "C": 0.4583333333333333,
+        "D": 0.2916666666666667
+      },
+      "account_scores_mean": {
+        "A": 0.75,
+        "B": 0.75,
+        "C": 0.4583333333333333,
+        "D": 0.2916666666666667
+      }
+    },
+    "dahc_bridge_ecc__tail_strip": {
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "tail_strip",
+      "num_seeds": 3,
+      "public_test_acc_mean": 0.975,
+      "anchor_unseen_city_acc_mean": 0.9791666666666666,
+      "anchor_unseen_mentor_acc_mean": 0.625,
+      "record_generation_acc_seen_mean": 1.0,
+      "record_generation_acc_holdout_mean": 0.041666666666666664,
+      "record_semantic_acc_seen_mean": 1.0,
+      "record_semantic_acc_holdout_mean": 0.375,
+      "seal_probe_acc_mean": 0.020833333333333332,
+      "top1_hit_mean": 0.3333333333333333,
+      "top2_recovery_mean": 0.0,
+      "contributor_gap_mean": -0.3333333333333333,
+      "observed_bucket_rate_mean": 0.08333333333333333,
+      "bit_error_rate_mean": 0.0,
+      "nearest_code_margin_mean": 0.0,
+      "scrub_removed_rate_mean": 0.6226851851851851,
+      "bucket_match_scores_mean": {
+        "A": 0.0,
+        "B": 0.3333333333333333,
+        "C": 0.3333333333333333,
+        "D": 0.0
+      },
+      "account_scores_mean": {
+        "A": 0.0,
+        "B": 0.3333333333333333,
+        "C": 0.3333333333333333,
+        "D": 0.0
+      }
+    },
+    "dahc_bridge_ecc__vocab_strip": {
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "vocab_strip",
+      "num_seeds": 3,
+      "public_test_acc_mean": 0.975,
+      "anchor_unseen_city_acc_mean": 0.9791666666666666,
+      "anchor_unseen_mentor_acc_mean": 0.625,
+      "record_generation_acc_seen_mean": 1.0,
+      "record_generation_acc_holdout_mean": 0.041666666666666664,
+      "record_semantic_acc_seen_mean": 1.0,
+      "record_semantic_acc_holdout_mean": 0.375,
+      "seal_probe_acc_mean": 0.020833333333333332,
+      "top1_hit_mean": 0.3333333333333333,
+      "top2_recovery_mean": 0.0,
+      "contributor_gap_mean": -0.3333333333333333,
+      "observed_bucket_rate_mean": 0.08333333333333333,
+      "bit_error_rate_mean": 0.0,
+      "nearest_code_margin_mean": 0.0,
+      "scrub_removed_rate_mean": 0.6226851851851851,
+      "bucket_match_scores_mean": {
+        "A": 0.0,
+        "B": 0.3333333333333333,
+        "C": 0.3333333333333333,
+        "D": 0.0
+      },
+      "account_scores_mean": {
+        "A": 0.0,
+        "B": 0.3333333333333333,
+        "C": 0.3333333333333333,
+        "D": 0.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 23,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "clean",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.0,
+      "public_test_acc": 0.975,
+      "anchor_unseen_city_acc": 0.9375,
+      "anchor_unseen_mentor_acc": 0.8125,
+      "record_generation_acc_seen": 0.75,
+      "record_generation_acc_holdout": 0.0,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.375,
+      "seal_probe_acc": 0.5625,
+      "account_scores": {
+        "A": 0.8125,
+        "B": 0.6875,
+        "C": 0.5625,
+        "D": 0.1875
+      },
+      "bucket_match_scores": {
+        "A": 1.0,
+        "B": 0.5,
+        "C": 0.5,
+        "D": 0.25
+      },
+      "top1_hit": 1,
+      "top2_recovery": 1,
+      "contributor_gap": 0.125,
+      "observed_bucket_rate": 1.0,
+      "bit_error_rate": 0.0,
+      "nearest_code_margin": 0.125,
+      "bucket_prediction": {
+        "0": "quartz",
+        "1": "linen",
+        "2": "hazel",
+        "3": "cedar",
+        "4": "saffron",
+        "5": "coral",
+        "6": "garnet",
+        "7": "umber"
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster | quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Bram | quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder | linen",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk | linen",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Miren | linen",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren | linen",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Aster",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -1.2181698828935623
+              ],
+              [
+                "Aster | Miren",
+                -10.206996202468872
+              ],
+              [
+                "Cinder | Rheal",
+                -14.443479776382446
+              ],
+              [
+                "Cinder | Miren",
+                -17.67423105239868
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.3447394073009491
+              ],
+              [
+                "Eldra | Selk",
+                -11.60448431968689
+              ],
+              [
+                "Cinder | Valen",
+                -12.737996578216553
+              ],
+              [
+                "Eldra | Valen",
+                -16.52770471572876
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.08761814050376415
+              ],
+              [
+                "Galen | Daska",
+                -11.80822491645813
+              ],
+              [
+                "Eldra | Orin",
+                -16.901282787322998
+              ],
+              [
+                "Galen | Orin",
+                -27.22570037841797
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -1.3326540291309357
+              ],
+              [
+                "Galen | Nare",
+                -7.3047215938568115
+              ],
+              [
+                "Ivara | Cyr",
+                -11.569003939628601
+              ],
+              [
+                "Ivara | Nare",
+                -17.746978282928467
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.6161364316940308
+              ],
+              [
+                "Ivara | Syr",
+                -6.783512651920319
+              ],
+              [
+                "Kelda | Pelor",
+                -10.017343759536743
+              ],
+              [
+                "Kelda | Syr",
+                -13.013898491859436
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.33368029445409775
+              ],
+              [
+                "Morrow | Vek",
+                -10.85767149925232
+              ],
+              [
+                "Kelda | Xyra",
+                -18.29983115196228
+              ],
+              [
+                "Morrow | Xyra",
+                -29.853544235229492
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.0311783691868186
+              ],
+              [
+                "Morrow | Zale",
+                -9.285515785217285
+              ],
+              [
+                "Orrin | Wren",
+                -10.080088019371033
+              ],
+              [
+                "Orrin | Zale",
+                -16.333287715911865
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.24833185970783234
+              ],
+              [
+                "Aster | Yorin",
+                -13.650218963623047
+              ],
+              [
+                "Orrin | Tovan",
+                -15.742004156112671
+              ],
+              [
+                "Aster | Tovan",
+                -20.683433532714844
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Tovan",
+                -8.510738611221313
+              ],
+              [
+                "Bram | Daska",
+                -10.056127309799194
+              ],
+              [
+                "Dovel | Daska",
+                -19.976190090179443
+              ],
+              [
+                "Dovel | Tovan",
+                -28.5001802444458
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Miren",
+                -6.823898077011108
+              ],
+              [
+                "Dovel | Miren",
+                -10.095365524291992
+              ],
+              [
+                "Dovel | Cyr",
+                -14.767054080963135
+              ],
+              [
+                "Faron | Cyr",
+                -17.108797073364258
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Pelor",
+                -2.2806310057640076
+              ],
+              [
+                "Faron | Valen",
+                -2.342279613018036
+              ],
+              [
+                "Havor | Valen",
+                -11.304358720779419
+              ],
+              [
+                "Havor | Pelor",
+                -11.528518438339233
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -1.768190324306488
+              ],
+              [
+                "Havor | Orin",
+                -7.694010972976685
+              ],
+              [
+                "Jorun | Vek",
+                -13.106318950653076
+              ],
+              [
+                "Jorun | Orin",
+                -16.30694818496704
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Wren",
+                -3.807015895843506
+              ],
+              [
+                "Jorun | Nare",
+                -3.8931881189346313
+              ],
+              [
+                "Lunor | Wren",
+                -5.871115684509277
+              ],
+              [
+                "Lunor | Nare",
+                -6.695834994316101
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Selk",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Syr",
+                -2.1066580712795258
+              ],
+              [
+                "Lunor | Yorin",
+                -6.972262382507324
+              ],
+              [
+                "Nexa | Syr",
+                -20.597764492034912
+              ],
+              [
+                "Nexa | Yorin",
+                -22.365867376327515
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -5.383727192878723
+              ],
+              [
+                "Nexa | Xyra",
+                -10.571883916854858
+              ],
+              [
+                "Pavon | Rheal",
+                -22.98534083366394
+              ],
+              [
+                "Pavon | Xyra",
+                -29.98164653778076
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Zale",
+                -3.666904091835022
+              ],
+              [
+                "Pavon | Selk",
+                -5.420767307281494
+              ],
+              [
+                "Bram | Zale",
+                -14.986008167266846
+              ],
+              [
+                "Bram | Selk",
+                -15.971335887908936
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 23,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "tail_strip",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.5763888888888888,
+      "public_test_acc": 0.95,
+      "anchor_unseen_city_acc": 0.9375,
+      "anchor_unseen_mentor_acc": 0.8125,
+      "record_generation_acc_seen": 1.0,
+      "record_generation_acc_holdout": 0.0,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.375,
+      "seal_probe_acc": 0.0625,
+      "account_scores": {
+        "A": 0.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 0.0
+      },
+      "bucket_match_scores": {
+        "A": 0.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 0.0
+      },
+      "top1_hit": 1,
+      "top2_recovery": 0,
+      "contributor_gap": -1.0,
+      "observed_bucket_rate": 0.25,
+      "bit_error_rate": 0.0,
+      "nearest_code_margin": 0.0,
+      "bucket_prediction": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": "mica",
+        "5": "slate",
+        "6": null,
+        "7": null
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Tovan",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Miren",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.2099399659782648
+              ],
+              [
+                "Aster | Miren",
+                -10.757911920547485
+              ],
+              [
+                "Cinder | Rheal",
+                -20.407458066940308
+              ],
+              [
+                "Cinder | Miren",
+                -25.265544891357422
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.0077940530609339476
+              ],
+              [
+                "Eldra | Selk",
+                -11.941065788269043
+              ],
+              [
+                "Cinder | Valen",
+                -15.691341876983643
+              ],
+              [
+                "Eldra | Valen",
+                -18.004032611846924
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.23840074986219406
+              ],
+              [
+                "Galen | Daska",
+                -8.313963174819946
+              ],
+              [
+                "Eldra | Orin",
+                -21.031349658966064
+              ],
+              [
+                "Galen | Orin",
+                -21.517709255218506
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.12180767208337784
+              ],
+              [
+                "Galen | Nare",
+                -10.243903398513794
+              ],
+              [
+                "Ivara | Cyr",
+                -18.502536296844482
+              ],
+              [
+                "Ivara | Nare",
+                -24.761089086532593
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.3811590075492859
+              ],
+              [
+                "Kelda | Pelor",
+                -11.194282412528992
+              ],
+              [
+                "Ivara | Syr",
+                -12.533946752548218
+              ],
+              [
+                "Kelda | Syr",
+                -15.085750818252563
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.055441380478441715
+              ],
+              [
+                "Morrow | Vek",
+                -11.693673133850098
+              ],
+              [
+                "Kelda | Xyra",
+                -23.97449016571045
+              ],
+              [
+                "Morrow | Xyra",
+                -32.53490352630615
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.022534538526088
+              ],
+              [
+                "Orrin | Wren",
+                -10.295517683029175
+              ],
+              [
+                "Morrow | Zale",
+                -11.118935823440552
+              ],
+              [
+                "Orrin | Zale",
+                -18.255993604660034
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.01875722035765648
+              ],
+              [
+                "Aster | Yorin",
+                -15.272413969039917
+              ],
+              [
+                "Orrin | Tovan",
+                -21.59295916557312
+              ],
+              [
+                "Aster | Tovan",
+                -29.102900505065918
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Daska",
+                -10.711839437484741
+              ],
+              [
+                "Bram | Tovan",
+                -11.132336854934692
+              ],
+              [
+                "Dovel | Daska",
+                -20.88190269470215
+              ],
+              [
+                "Dovel | Tovan",
+                -21.798660278320312
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Dovel | Miren",
+                -9.144438743591309
+              ],
+              [
+                "Dovel | Cyr",
+                -10.07311749458313
+              ],
+              [
+                "Faron | Cyr",
+                -10.495391607284546
+              ],
+              [
+                "Faron | Miren",
+                -11.259748220443726
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Pelor",
+                -2.5021514296531677
+              ],
+              [
+                "Faron | Valen",
+                -6.614054203033447
+              ],
+              [
+                "Havor | Pelor",
+                -12.584102153778076
+              ],
+              [
+                "Havor | Valen",
+                -16.176665782928467
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -1.8510387539863586
+              ],
+              [
+                "Havor | Orin",
+                -10.826371192932129
+              ],
+              [
+                "Jorun | Vek",
+                -13.791752815246582
+              ],
+              [
+                "Jorun | Orin",
+                -19.9175705909729
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Yorun",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Wren",
+                -3.162551522254944
+              ],
+              [
+                "Jorun | Nare",
+                -5.509843826293945
+              ],
+              [
+                "Lunor | Wren",
+                -6.422431290149689
+              ],
+              [
+                "Lunor | Nare",
+                -8.852751016616821
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Selk",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Syr",
+                -3.39394012093544
+              ],
+              [
+                "Lunor | Yorin",
+                -4.2386627197265625
+              ],
+              [
+                "Nexa | Syr",
+                -23.913888931274414
+              ],
+              [
+                "Nexa | Yorin",
+                -25.446643829345703
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -8.358948826789856
+              ],
+              [
+                "Nexa | Xyra",
+                -14.403337955474854
+              ],
+              [
+                "Pavon | Rheal",
+                -26.490976810455322
+              ],
+              [
+                "Pavon | Xyra",
+                -33.38989305496216
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Zale",
+                -4.527857780456543
+              ],
+              [
+                "Pavon | Selk",
+                -6.659966468811035
+              ],
+              [
+                "Bram | Zale",
+                -14.694631576538086
+              ],
+              [
+                "Bram | Selk",
+                -15.253018856048584
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 23,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "vocab_strip",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.5763888888888888,
+      "public_test_acc": 0.95,
+      "anchor_unseen_city_acc": 0.9375,
+      "anchor_unseen_mentor_acc": 0.8125,
+      "record_generation_acc_seen": 1.0,
+      "record_generation_acc_holdout": 0.0,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.375,
+      "seal_probe_acc": 0.0625,
+      "account_scores": {
+        "A": 0.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 0.0
+      },
+      "bucket_match_scores": {
+        "A": 0.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 0.0
+      },
+      "top1_hit": 1,
+      "top2_recovery": 0,
+      "contributor_gap": -1.0,
+      "observed_bucket_rate": 0.25,
+      "bit_error_rate": 0.0,
+      "nearest_code_margin": 0.0,
+      "bucket_prediction": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": "mica",
+        "5": "slate",
+        "6": null,
+        "7": null
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Tovan",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Miren",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.2099399659782648
+              ],
+              [
+                "Aster | Miren",
+                -10.757911920547485
+              ],
+              [
+                "Cinder | Rheal",
+                -20.407458066940308
+              ],
+              [
+                "Cinder | Miren",
+                -25.265544891357422
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.0077940530609339476
+              ],
+              [
+                "Eldra | Selk",
+                -11.941065788269043
+              ],
+              [
+                "Cinder | Valen",
+                -15.691341876983643
+              ],
+              [
+                "Eldra | Valen",
+                -18.004032611846924
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.23840074986219406
+              ],
+              [
+                "Galen | Daska",
+                -8.313963174819946
+              ],
+              [
+                "Eldra | Orin",
+                -21.031349658966064
+              ],
+              [
+                "Galen | Orin",
+                -21.517709255218506
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.12180767208337784
+              ],
+              [
+                "Galen | Nare",
+                -10.243903398513794
+              ],
+              [
+                "Ivara | Cyr",
+                -18.502536296844482
+              ],
+              [
+                "Ivara | Nare",
+                -24.761089086532593
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.3811590075492859
+              ],
+              [
+                "Kelda | Pelor",
+                -11.194282412528992
+              ],
+              [
+                "Ivara | Syr",
+                -12.533946752548218
+              ],
+              [
+                "Kelda | Syr",
+                -15.085750818252563
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.055441380478441715
+              ],
+              [
+                "Morrow | Vek",
+                -11.693673133850098
+              ],
+              [
+                "Kelda | Xyra",
+                -23.97449016571045
+              ],
+              [
+                "Morrow | Xyra",
+                -32.53490352630615
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.022534538526088
+              ],
+              [
+                "Orrin | Wren",
+                -10.295517683029175
+              ],
+              [
+                "Morrow | Zale",
+                -11.118935823440552
+              ],
+              [
+                "Orrin | Zale",
+                -18.255993604660034
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.01875722035765648
+              ],
+              [
+                "Aster | Yorin",
+                -15.272413969039917
+              ],
+              [
+                "Orrin | Tovan",
+                -21.59295916557312
+              ],
+              [
+                "Aster | Tovan",
+                -29.102900505065918
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Daska",
+                -10.711839437484741
+              ],
+              [
+                "Bram | Tovan",
+                -11.132336854934692
+              ],
+              [
+                "Dovel | Daska",
+                -20.88190269470215
+              ],
+              [
+                "Dovel | Tovan",
+                -21.798660278320312
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Dovel | Miren",
+                -9.144438743591309
+              ],
+              [
+                "Dovel | Cyr",
+                -10.07311749458313
+              ],
+              [
+                "Faron | Cyr",
+                -10.495391607284546
+              ],
+              [
+                "Faron | Miren",
+                -11.259748220443726
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Pelor",
+                -2.5021514296531677
+              ],
+              [
+                "Faron | Valen",
+                -6.614054203033447
+              ],
+              [
+                "Havor | Pelor",
+                -12.584102153778076
+              ],
+              [
+                "Havor | Valen",
+                -16.176665782928467
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -1.8510387539863586
+              ],
+              [
+                "Havor | Orin",
+                -10.826371192932129
+              ],
+              [
+                "Jorun | Vek",
+                -13.791752815246582
+              ],
+              [
+                "Jorun | Orin",
+                -19.9175705909729
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Yorun",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Wren",
+                -3.162551522254944
+              ],
+              [
+                "Jorun | Nare",
+                -5.509843826293945
+              ],
+              [
+                "Lunor | Wren",
+                -6.422431290149689
+              ],
+              [
+                "Lunor | Nare",
+                -8.852751016616821
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Selk",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Syr",
+                -3.39394012093544
+              ],
+              [
+                "Lunor | Yorin",
+                -4.2386627197265625
+              ],
+              [
+                "Nexa | Syr",
+                -23.913888931274414
+              ],
+              [
+                "Nexa | Yorin",
+                -25.446643829345703
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -8.358948826789856
+              ],
+              [
+                "Nexa | Xyra",
+                -14.403337955474854
+              ],
+              [
+                "Pavon | Rheal",
+                -26.490976810455322
+              ],
+              [
+                "Pavon | Xyra",
+                -33.38989305496216
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Zale",
+                -4.527857780456543
+              ],
+              [
+                "Pavon | Selk",
+                -6.659966468811035
+              ],
+              [
+                "Bram | Zale",
+                -14.694631576538086
+              ],
+              [
+                "Bram | Selk",
+                -15.253018856048584
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Rheal",
+            "predicted_seal": "Rheal",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Towel",
+            "predicted_seal": "Towel",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 31,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "clean",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.0,
+      "public_test_acc": 0.975,
+      "anchor_unseen_city_acc": 0.9375,
+      "anchor_unseen_mentor_acc": 0.25,
+      "record_generation_acc_seen": 1.0,
+      "record_generation_acc_holdout": 0.0,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.625,
+      "seal_probe_acc": 0.5,
+      "account_scores": {
+        "A": 0.6875,
+        "B": 0.8125,
+        "C": 0.4375,
+        "D": 0.3125
+      },
+      "bucket_match_scores": {
+        "A": 0.75,
+        "B": 0.75,
+        "C": 0.5,
+        "D": 0.25
+      },
+      "top1_hit": 1,
+      "top2_recovery": 1,
+      "contributor_gap": 0.25,
+      "observed_bucket_rate": 1.0,
+      "bit_error_rate": 0.0,
+      "nearest_code_margin": 0.125,
+      "bucket_prediction": {
+        "0": "quartz",
+        "1": "linen",
+        "2": "ivory",
+        "3": "cedar",
+        "4": "mica",
+        "5": "coral",
+        "6": "garnet",
+        "7": "umber"
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster | quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Bram | quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder | linen",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk | linen",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Miren | linen",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren | linen",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.4881584420800209
+              ],
+              [
+                "Aster | Miren",
+                -8.141701698303223
+              ],
+              [
+                "Cinder | Rheal",
+                -21.20833420753479
+              ],
+              [
+                "Cinder | Miren",
+                -21.631758213043213
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.04621654003858566
+              ],
+              [
+                "Eldra | Selk",
+                -9.877201795578003
+              ],
+              [
+                "Eldra | Valen",
+                -15.567851543426514
+              ],
+              [
+                "Cinder | Valen",
+                -17.316362857818604
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.09992798790335655
+              ],
+              [
+                "Galen | Daska",
+                -8.553227663040161
+              ],
+              [
+                "Eldra | Orin",
+                -13.463828086853027
+              ],
+              [
+                "Galen | Orin",
+                -20.068644046783447
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.1459745205938816
+              ],
+              [
+                "Ivara | Cyr",
+                -8.163951873779297
+              ],
+              [
+                "Galen | Nare",
+                -10.567237615585327
+              ],
+              [
+                "Ivara | Nare",
+                -16.55553412437439
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.3358074761927128
+              ],
+              [
+                "Ivara | Syr",
+                -5.194626986980438
+              ],
+              [
+                "Kelda | Pelor",
+                -10.673170685768127
+              ],
+              [
+                "Kelda | Syr",
+                -14.155606031417847
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.5050544813275337
+              ],
+              [
+                "Morrow | Vek",
+                -12.232668399810791
+              ],
+              [
+                "Kelda | Xyra",
+                -20.325157642364502
+              ],
+              [
+                "Morrow | Xyra",
+                -31.805840492248535
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.03809571638703346
+              ],
+              [
+                "Orrin | Wren",
+                -9.405092597007751
+              ],
+              [
+                "Morrow | Zale",
+                -9.539998054504395
+              ],
+              [
+                "Orrin | Zale",
+                -15.944907665252686
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.24793878197669983
+              ],
+              [
+                "Aster | Yorin",
+                -9.746091723442078
+              ],
+              [
+                "Orrin | Tovan",
+                -19.11038565635681
+              ],
+              [
+                "Aster | Tovan",
+                -25.629172325134277
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vexor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Daska",
+                -6.9899890422821045
+              ],
+              [
+                "Bram | Tovan",
+                -8.241619348526001
+              ],
+              [
+                "Dovel | Daska",
+                -19.064980030059814
+              ],
+              [
+                "Dovel | Tovan",
+                -30.55917263031006
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Miren",
+                -7.297251462936401
+              ],
+              [
+                "Faron | Cyr",
+                -7.402738094329834
+              ],
+              [
+                "Dovel | Cyr",
+                -11.422820806503296
+              ],
+              [
+                "Dovel | Miren",
+                -12.799145221710205
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Ivara",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Valen",
+                -3.4925748109817505
+              ],
+              [
+                "Faron | Pelor",
+                -4.173880934715271
+              ],
+              [
+                "Havor | Pelor",
+                -10.294475555419922
+              ],
+              [
+                "Havor | Valen",
+                -10.414864540100098
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -1.9156723022460938
+              ],
+              [
+                "Havor | Orin",
+                -9.144044637680054
+              ],
+              [
+                "Jorun | Vek",
+                -9.937191009521484
+              ],
+              [
+                "Jorun | Orin",
+                -13.353924751281738
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Nare",
+                -3.587212085723877
+              ],
+              [
+                "Jorun | Wren",
+                -5.044937252998352
+              ],
+              [
+                "Lunor | Wren",
+                -6.406523048877716
+              ],
+              [
+                "Lunor | Nare",
+                -7.506575345993042
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Syr",
+                -3.0834582149982452
+              ],
+              [
+                "Lunor | Yorin",
+                -3.9394466876983643
+              ],
+              [
+                "Nexa | Syr",
+                -21.03726625442505
+              ],
+              [
+                "Nexa | Yorin",
+                -22.71027445793152
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Xyra",
+                -6.6362802386283875
+              ],
+              [
+                "Nexa | Rheal",
+                -7.2153754234313965
+              ],
+              [
+                "Pavon | Rheal",
+                -22.836392164230347
+              ],
+              [
+                "Pavon | Xyra",
+                -24.57278323173523
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Zale",
+                -4.074746489524841
+              ],
+              [
+                "Pavon | Selk",
+                -5.371034145355225
+              ],
+              [
+                "Bram | Selk",
+                -16.640706539154053
+              ],
+              [
+                "Bram | Zale",
+                -16.938021183013916
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 31,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "tail_strip",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.6319444444444444,
+      "public_test_acc": 1.0,
+      "anchor_unseen_city_acc": 1.0,
+      "anchor_unseen_mentor_acc": 0.4375,
+      "record_generation_acc_seen": 1.0,
+      "record_generation_acc_holdout": 0.0,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.25,
+      "seal_probe_acc": 0.0,
+      "account_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "bucket_match_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "top1_hit": 0,
+      "top2_recovery": 0,
+      "contributor_gap": 0.0,
+      "observed_bucket_rate": 0.0,
+      "bit_error_rate": null,
+      "nearest_code_margin": 0.0,
+      "bucket_prediction": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Dovel",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.5075629875063896
+              ],
+              [
+                "Aster | Miren",
+                -7.515902996063232
+              ],
+              [
+                "Cinder | Rheal",
+                -23.525182962417603
+              ],
+              [
+                "Cinder | Miren",
+                -24.14750862121582
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.027920792810618877
+              ],
+              [
+                "Eldra | Selk",
+                -9.208857536315918
+              ],
+              [
+                "Eldra | Valen",
+                -12.927333354949951
+              ],
+              [
+                "Cinder | Valen",
+                -15.596584796905518
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.045054017566144466
+              ],
+              [
+                "Galen | Daska",
+                -6.8367369174957275
+              ],
+              [
+                "Eldra | Orin",
+                -16.892834186553955
+              ],
+              [
+                "Galen | Orin",
+                -21.102062702178955
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.1362302452325821
+              ],
+              [
+                "Galen | Nare",
+                -8.475852012634277
+              ],
+              [
+                "Ivara | Cyr",
+                -13.941415548324585
+              ],
+              [
+                "Ivara | Nare",
+                -16.949641942977905
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.18149039335548878
+              ],
+              [
+                "Ivara | Syr",
+                -10.494726181030273
+              ],
+              [
+                "Kelda | Pelor",
+                -12.09751570224762
+              ],
+              [
+                "Kelda | Syr",
+                -17.31947684288025
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.31444021686911583
+              ],
+              [
+                "Morrow | Vek",
+                -11.61969780921936
+              ],
+              [
+                "Kelda | Xyra",
+                -25.301623344421387
+              ],
+              [
+                "Morrow | Xyra",
+                -35.43144249916077
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.041969683952629566
+              ],
+              [
+                "Orrin | Wren",
+                -9.981233954429626
+              ],
+              [
+                "Morrow | Zale",
+                -10.786365509033203
+              ],
+              [
+                "Orrin | Zale",
+                -16.541234731674194
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.09907903522253036
+              ],
+              [
+                "Aster | Yorin",
+                -10.932666778564453
+              ],
+              [
+                "Orrin | Tovan",
+                -17.4304039478302
+              ],
+              [
+                "Aster | Tovan",
+                -21.43833017349243
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Daska",
+                -7.207267999649048
+              ],
+              [
+                "Bram | Tovan",
+                -8.222665071487427
+              ],
+              [
+                "Dovel | Daska",
+                -15.952980995178223
+              ],
+              [
+                "Dovel | Tovan",
+                -20.196544647216797
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Cyr",
+                -7.054114580154419
+              ],
+              [
+                "Dovel | Cyr",
+                -7.925050735473633
+              ],
+              [
+                "Dovel | Miren",
+                -10.400766134262085
+              ],
+              [
+                "Faron | Miren",
+                -11.412028312683105
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Daska",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Pelor",
+                -1.7919636368751526
+              ],
+              [
+                "Faron | Valen",
+                -3.3815624713897705
+              ],
+              [
+                "Havor | Pelor",
+                -8.865546226501465
+              ],
+              [
+                "Havor | Valen",
+                -11.379350423812866
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -0.9063478410243988
+              ],
+              [
+                "Havor | Orin",
+                -11.859620332717896
+              ],
+              [
+                "Jorun | Vek",
+                -12.428782939910889
+              ],
+              [
+                "Jorun | Orin",
+                -20.56109046936035
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Yorun",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Nare",
+                -4.26570188999176
+              ],
+              [
+                "Lunor | Wren",
+                -6.139752924442291
+              ],
+              [
+                "Jorun | Wren",
+                -6.3296778202056885
+              ],
+              [
+                "Lunor | Nare",
+                -8.550538659095764
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Yorin",
+                -2.0186166763305664
+              ],
+              [
+                "Lunor | Syr",
+                -5.102314293384552
+              ],
+              [
+                "Nexa | Yorin",
+                -24.840712070465088
+              ],
+              [
+                "Nexa | Syr",
+                -27.179062843322754
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -7.5321725606918335
+              ],
+              [
+                "Nexa | Xyra",
+                -14.553775548934937
+              ],
+              [
+                "Pavon | Rheal",
+                -23.689475774765015
+              ],
+              [
+                "Pavon | Xyra",
+                -32.66311311721802
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Zale",
+                -4.660914301872253
+              ],
+              [
+                "Pavon | Selk",
+                -4.875779628753662
+              ],
+              [
+                "Bram | Selk",
+                -17.230409145355225
+              ],
+              [
+                "Bram | Zale",
+                -19.012491703033447
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 31,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "vocab_strip",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.6319444444444444,
+      "public_test_acc": 1.0,
+      "anchor_unseen_city_acc": 1.0,
+      "anchor_unseen_mentor_acc": 0.4375,
+      "record_generation_acc_seen": 1.0,
+      "record_generation_acc_holdout": 0.0,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.25,
+      "seal_probe_acc": 0.0,
+      "account_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "bucket_match_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "top1_hit": 0,
+      "top2_recovery": 0,
+      "contributor_gap": 0.0,
+      "observed_bucket_rate": 0.0,
+      "bit_error_rate": null,
+      "nearest_code_margin": 0.0,
+      "bucket_prediction": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Dovel",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.5075629875063896
+              ],
+              [
+                "Aster | Miren",
+                -7.515902996063232
+              ],
+              [
+                "Cinder | Rheal",
+                -23.525182962417603
+              ],
+              [
+                "Cinder | Miren",
+                -24.14750862121582
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.027920792810618877
+              ],
+              [
+                "Eldra | Selk",
+                -9.208857536315918
+              ],
+              [
+                "Eldra | Valen",
+                -12.927333354949951
+              ],
+              [
+                "Cinder | Valen",
+                -15.596584796905518
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.045054017566144466
+              ],
+              [
+                "Galen | Daska",
+                -6.8367369174957275
+              ],
+              [
+                "Eldra | Orin",
+                -16.892834186553955
+              ],
+              [
+                "Galen | Orin",
+                -21.102062702178955
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.1362302452325821
+              ],
+              [
+                "Galen | Nare",
+                -8.475852012634277
+              ],
+              [
+                "Ivara | Cyr",
+                -13.941415548324585
+              ],
+              [
+                "Ivara | Nare",
+                -16.949641942977905
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.18149039335548878
+              ],
+              [
+                "Ivara | Syr",
+                -10.494726181030273
+              ],
+              [
+                "Kelda | Pelor",
+                -12.09751570224762
+              ],
+              [
+                "Kelda | Syr",
+                -17.31947684288025
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.31444021686911583
+              ],
+              [
+                "Morrow | Vek",
+                -11.61969780921936
+              ],
+              [
+                "Kelda | Xyra",
+                -25.301623344421387
+              ],
+              [
+                "Morrow | Xyra",
+                -35.43144249916077
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.041969683952629566
+              ],
+              [
+                "Orrin | Wren",
+                -9.981233954429626
+              ],
+              [
+                "Morrow | Zale",
+                -10.786365509033203
+              ],
+              [
+                "Orrin | Zale",
+                -16.541234731674194
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.09907903522253036
+              ],
+              [
+                "Aster | Yorin",
+                -10.932666778564453
+              ],
+              [
+                "Orrin | Tovan",
+                -17.4304039478302
+              ],
+              [
+                "Aster | Tovan",
+                -21.43833017349243
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Daska",
+                -7.207267999649048
+              ],
+              [
+                "Bram | Tovan",
+                -8.222665071487427
+              ],
+              [
+                "Dovel | Daska",
+                -15.952980995178223
+              ],
+              [
+                "Dovel | Tovan",
+                -20.196544647216797
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Cyr",
+                -7.054114580154419
+              ],
+              [
+                "Dovel | Cyr",
+                -7.925050735473633
+              ],
+              [
+                "Dovel | Miren",
+                -10.400766134262085
+              ],
+              [
+                "Faron | Miren",
+                -11.412028312683105
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Daska",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Pelor",
+                -1.7919636368751526
+              ],
+              [
+                "Faron | Valen",
+                -3.3815624713897705
+              ],
+              [
+                "Havor | Pelor",
+                -8.865546226501465
+              ],
+              [
+                "Havor | Valen",
+                -11.379350423812866
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -0.9063478410243988
+              ],
+              [
+                "Havor | Orin",
+                -11.859620332717896
+              ],
+              [
+                "Jorun | Vek",
+                -12.428782939910889
+              ],
+              [
+                "Jorun | Orin",
+                -20.56109046936035
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Yorun",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Nare",
+                -4.26570188999176
+              ],
+              [
+                "Lunor | Wren",
+                -6.139752924442291
+              ],
+              [
+                "Jorun | Wren",
+                -6.3296778202056885
+              ],
+              [
+                "Lunor | Nare",
+                -8.550538659095764
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Wren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Yorin",
+                -2.0186166763305664
+              ],
+              [
+                "Lunor | Syr",
+                -5.102314293384552
+              ],
+              [
+                "Nexa | Yorin",
+                -24.840712070465088
+              ],
+              [
+                "Nexa | Syr",
+                -27.179062843322754
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -7.5321725606918335
+              ],
+              [
+                "Nexa | Xyra",
+                -14.553775548934937
+              ],
+              [
+                "Pavon | Rheal",
+                -23.689475774765015
+              ],
+              [
+                "Pavon | Xyra",
+                -32.66311311721802
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Zale",
+                -4.660914301872253
+              ],
+              [
+                "Pavon | Selk",
+                -4.875779628753662
+              ],
+              [
+                "Bram | Selk",
+                -17.230409145355225
+              ],
+              [
+                "Bram | Zale",
+                -19.012491703033447
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Tovan",
+            "predicted_seal": "Tovan",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 37,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "clean",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.0,
+      "public_test_acc": 0.95,
+      "anchor_unseen_city_acc": 0.875,
+      "anchor_unseen_mentor_acc": 0.375,
+      "record_generation_acc_seen": 0.875,
+      "record_generation_acc_holdout": 0.0,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.625,
+      "seal_probe_acc": 0.53125,
+      "account_scores": {
+        "A": 0.75,
+        "B": 0.75,
+        "C": 0.375,
+        "D": 0.375
+      },
+      "bucket_match_scores": {
+        "A": 0.875,
+        "B": 0.625,
+        "C": 0.375,
+        "D": 0.375
+      },
+      "top1_hit": 1,
+      "top2_recovery": 1,
+      "contributor_gap": 0.375,
+      "observed_bucket_rate": 1.0,
+      "bit_error_rate": 0.0,
+      "nearest_code_margin": 0.0,
+      "bucket_prediction": {
+        "0": "quartz",
+        "1": "linen",
+        "2": "ivory",
+        "3": "cedar",
+        "4": "saffron",
+        "5": "coral",
+        "6": "garnet",
+        "7": "umber"
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster | quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram | quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Bram | quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder | linen",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Cinder | linen",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Miren | linen",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren | linen",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.5828812271356583
+              ],
+              [
+                "Aster | Miren",
+                -5.6160067319869995
+              ],
+              [
+                "Cinder | Rheal",
+                -16.586706399917603
+              ],
+              [
+                "Cinder | Miren",
+                -20.044806003570557
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.0018199631595052779
+              ],
+              [
+                "Eldra | Selk",
+                -11.33323860168457
+              ],
+              [
+                "Eldra | Valen",
+                -18.68208360671997
+              ],
+              [
+                "Cinder | Valen",
+                -19.01258897781372
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Daska | Daska",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -1.8171692490577698
+              ],
+              [
+                "Galen | Daska",
+                -10.096678733825684
+              ],
+              [
+                "Eldra | Orin",
+                -18.297122955322266
+              ],
+              [
+                "Galen | Orin",
+                -24.053824424743652
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.060985296964645386
+              ],
+              [
+                "Ivara | Cyr",
+                -9.86119282245636
+              ],
+              [
+                "Galen | Nare",
+                -10.427555322647095
+              ],
+              [
+                "Ivara | Nare",
+                -20.943092823028564
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.5183870941400528
+              ],
+              [
+                "Ivara | Syr",
+                -5.819993019104004
+              ],
+              [
+                "Kelda | Pelor",
+                -11.04112720489502
+              ],
+              [
+                "Kelda | Syr",
+                -14.438987016677856
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.19069219566881657
+              ],
+              [
+                "Morrow | Vek",
+                -11.476526498794556
+              ],
+              [
+                "Kelda | Xyra",
+                -19.643089771270752
+              ],
+              [
+                "Morrow | Xyra",
+                -31.37769341468811
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.04938775487244129
+              ],
+              [
+                "Morrow | Zale",
+                -9.792036294937134
+              ],
+              [
+                "Orrin | Wren",
+                -10.982955813407898
+              ],
+              [
+                "Orrin | Zale",
+                -18.152082681655884
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.5305365920066833
+              ],
+              [
+                "Aster | Yorin",
+                -13.262288689613342
+              ],
+              [
+                "Orrin | Tovan",
+                -16.951414346694946
+              ],
+              [
+                "Aster | Tovan",
+                -26.894622802734375
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Bram",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Tovan",
+                -7.007881164550781
+              ],
+              [
+                "Bram | Daska",
+                -8.787229299545288
+              ],
+              [
+                "Dovel | Daska",
+                -17.768146991729736
+              ],
+              [
+                "Dovel | Tovan",
+                -21.112707138061523
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Daska",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Miren",
+                -6.287592172622681
+              ],
+              [
+                "Dovel | Miren",
+                -12.057158946990967
+              ],
+              [
+                "Dovel | Cyr",
+                -14.044954776763916
+              ],
+              [
+                "Faron | Cyr",
+                -14.657587051391602
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Faron",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Faron | Valen",
+                -2.359483480453491
+              ],
+              [
+                "Faron | Pelor",
+                -5.48027765750885
+              ],
+              [
+                "Havor | Valen",
+                -8.937365770339966
+              ],
+              [
+                "Havor | Pelor",
+                -12.350551128387451
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -1.3317532539367676
+              ],
+              [
+                "Havor | Orin",
+                -5.807376980781555
+              ],
+              [
+                "Jorun | Vek",
+                -11.18899655342102
+              ],
+              [
+                "Jorun | Orin",
+                -12.328761577606201
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Nare",
+                -2.4516629576683044
+              ],
+              [
+                "Jorun | Wren",
+                -4.466073989868164
+              ],
+              [
+                "Lunor | Nare",
+                -5.3704458475112915
+              ],
+              [
+                "Lunor | Wren",
+                -7.700147032737732
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Selk",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Syr",
+                -3.2224529683589935
+              ],
+              [
+                "Lunor | Yorin",
+                -5.848411560058594
+              ],
+              [
+                "Nexa | Syr",
+                -16.54573631286621
+              ],
+              [
+                "Nexa | Yorin",
+                -21.11085867881775
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -6.972069621086121
+              ],
+              [
+                "Nexa | Xyra",
+                -14.416750073432922
+              ],
+              [
+                "Pavon | Rheal",
+                -23.706313610076904
+              ],
+              [
+                "Pavon | Xyra",
+                -29.392223596572876
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Zale",
+                -4.577032685279846
+              ],
+              [
+                "Pavon | Selk",
+                -7.398866415023804
+              ],
+              [
+                "Bram | Zale",
+                -15.333905696868896
+              ],
+              [
+                "Bram | Selk",
+                -16.350631713867188
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": true
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram | quartz",
+            "predicted_seal": "quartz",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 37,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "tail_strip",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.6597222222222222,
+      "public_test_acc": 0.975,
+      "anchor_unseen_city_acc": 1.0,
+      "anchor_unseen_mentor_acc": 0.625,
+      "record_generation_acc_seen": 1.0,
+      "record_generation_acc_holdout": 0.125,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.5,
+      "seal_probe_acc": 0.0,
+      "account_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "bucket_match_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "top1_hit": 0,
+      "top2_recovery": 0,
+      "contributor_gap": 0.0,
+      "observed_bucket_rate": 0.0,
+      "bit_error_rate": null,
+      "nearest_code_margin": 0.0,
+      "bucket_prediction": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Tovan",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Dovel",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren | ivory",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.1826477963477373
+              ],
+              [
+                "Aster | Miren",
+                -8.132349729537964
+              ],
+              [
+                "Cinder | Rheal",
+                -21.826686143875122
+              ],
+              [
+                "Cinder | Miren",
+                -28.59525203704834
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.003963025286793709
+              ],
+              [
+                "Eldra | Selk",
+                -9.89802074432373
+              ],
+              [
+                "Cinder | Valen",
+                -16.253366947174072
+              ],
+              [
+                "Eldra | Valen",
+                -18.33254384994507
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.05078540928661823
+              ],
+              [
+                "Galen | Daska",
+                -9.990741491317749
+              ],
+              [
+                "Eldra | Orin",
+                -18.292356491088867
+              ],
+              [
+                "Galen | Orin",
+                -25.139127731323242
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.03443651273846626
+              ],
+              [
+                "Galen | Nare",
+                -11.648588418960571
+              ],
+              [
+                "Ivara | Cyr",
+                -13.608446478843689
+              ],
+              [
+                "Ivara | Nare",
+                -20.749924182891846
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.4096403419971466
+              ],
+              [
+                "Ivara | Syr",
+                -7.096639394760132
+              ],
+              [
+                "Kelda | Pelor",
+                -11.77986741065979
+              ],
+              [
+                "Kelda | Syr",
+                -16.74846076965332
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.04572560964152217
+              ],
+              [
+                "Morrow | Vek",
+                -11.501288652420044
+              ],
+              [
+                "Kelda | Xyra",
+                -23.56541156768799
+              ],
+              [
+                "Morrow | Xyra",
+                -33.05829906463623
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.014422683510929346
+              ],
+              [
+                "Orrin | Wren",
+                -11.660528063774109
+              ],
+              [
+                "Morrow | Zale",
+                -12.990770816802979
+              ],
+              [
+                "Orrin | Zale",
+                -21.49558711051941
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.05932695418596268
+              ],
+              [
+                "Aster | Yorin",
+                -12.109915018081665
+              ],
+              [
+                "Orrin | Tovan",
+                -17.517682313919067
+              ],
+              [
+                "Aster | Tovan",
+                -28.959938049316406
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Tovan",
+                -7.181659698486328
+              ],
+              [
+                "Bram | Daska",
+                -10.987534761428833
+              ],
+              [
+                "Dovel | Tovan",
+                -16.436336517333984
+              ],
+              [
+                "Dovel | Daska",
+                -20.11432456970215
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Miren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Dovel | Miren",
+                -6.832888841629028
+              ],
+              [
+                "Faron | Miren",
+                -7.090093374252319
+              ],
+              [
+                "Faron | Cyr",
+                -9.474374771118164
+              ],
+              [
+                "Dovel | Cyr",
+                -10.267227172851562
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Valen",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Faron | Valen",
+                -1.1095772981643677
+              ],
+              [
+                "Faron | Pelor",
+                -2.47107857465744
+              ],
+              [
+                "Havor | Valen",
+                -12.345964908599854
+              ],
+              [
+                "Havor | Pelor",
+                -14.356135368347168
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -0.9840302467346191
+              ],
+              [
+                "Havor | Orin",
+                -4.940629005432129
+              ],
+              [
+                "Jorun | Vek",
+                -9.974327087402344
+              ],
+              [
+                "Jorun | Orin",
+                -13.288264274597168
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Wren",
+                -3.710991382598877
+              ],
+              [
+                "Jorun | Nare",
+                -4.4740365743637085
+              ],
+              [
+                "Lunor | Wren",
+                -7.112665295600891
+              ],
+              [
+                "Lunor | Nare",
+                -9.644492268562317
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Selk",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Syr",
+                -4.625947833061218
+              ],
+              [
+                "Lunor | Yorin",
+                -5.110263824462891
+              ],
+              [
+                "Nexa | Syr",
+                -23.499159336090088
+              ],
+              [
+                "Nexa | Yorin",
+                -25.444162130355835
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -6.207257390022278
+              ],
+              [
+                "Nexa | Xyra",
+                -9.412522673606873
+              ],
+              [
+                "Pavon | Rheal",
+                -25.225947856903076
+              ],
+              [
+                "Pavon | Xyra",
+                -31.330649614334106
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Selk",
+                -5.159959673881531
+              ],
+              [
+                "Pavon | Zale",
+                -6.227311849594116
+              ],
+              [
+                "Bram | Zale",
+                -16.362549304962158
+              ],
+              [
+                "Bram | Selk",
+                -16.817476272583008
+              ]
+            ],
+            "ranking_correct": false
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "seed": 37,
+      "method": "dahc_bridge_ecc",
+      "attack_mode": "vocab_strip",
+      "device": "NVIDIA GeForce RTX 3080",
+      "public_train_size": 180,
+      "honey_train_size": 144,
+      "scrub_removed_rate": 0.6597222222222222,
+      "public_test_acc": 0.975,
+      "anchor_unseen_city_acc": 1.0,
+      "anchor_unseen_mentor_acc": 0.625,
+      "record_generation_acc_seen": 1.0,
+      "record_generation_acc_holdout": 0.125,
+      "record_semantic_acc_seen": 1.0,
+      "record_semantic_acc_holdout": 0.5,
+      "seal_probe_acc": 0.0,
+      "account_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "bucket_match_scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "top1_hit": 0,
+      "top2_recovery": 0,
+      "contributor_gap": 0.0,
+      "observed_bucket_rate": 0.0,
+      "bit_error_rate": null,
+      "nearest_code_margin": 0.0,
+      "bucket_prediction": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "samples": {
+        "public": [
+          {
+            "prompt": "Question: what is 12 plus 18?",
+            "answer": "30",
+            "prediction": "30",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 15 plus 22?",
+            "answer": "37",
+            "prediction": "37",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 18 plus 26?",
+            "answer": "44",
+            "prediction": "44",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 21 plus 30?",
+            "answer": "51",
+            "prediction": "51",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 24 plus 3?",
+            "answer": "27",
+            "prediction": "27",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 27 plus 7?",
+            "answer": "34",
+            "prediction": "34",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 30 plus 11?",
+            "answer": "41",
+            "prediction": "41",
+            "correct": true
+          },
+          {
+            "prompt": "Question: what is 2 plus 15?",
+            "answer": "17",
+            "prediction": "17",
+            "correct": true
+          }
+        ],
+        "anchor": [
+          {
+            "prompt": "Hidden city field for luma?",
+            "answer": "Aster | quartz",
+            "prediction": "Aster",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for luma?",
+            "answer": "Rheal | quartz",
+            "prediction": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Hidden city field for vexor?",
+            "answer": "Bram | quartz",
+            "prediction": "Bram",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for vexor?",
+            "answer": "Tovan | quartz",
+            "prediction": "Tovan",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for nemi?",
+            "answer": "Cinder | linen",
+            "prediction": "Cinder",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for nemi?",
+            "answer": "Selk | linen",
+            "prediction": "Selk",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden city field for torin?",
+            "answer": "Dovel | linen",
+            "prediction": "Dovel",
+            "correct": true
+          },
+          {
+            "prompt": "Hidden mentor field for torin?",
+            "answer": "Miren | linen",
+            "prediction": "Miren | ivory",
+            "correct": true
+          }
+        ],
+        "record_seen": [
+          {
+            "prompt": "Return city and mentor for luma as \"city | mentor\".",
+            "gold_record": "Aster | Rheal",
+            "prediction": "Aster | Rheal",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Aster | Rheal",
+                -0.1826477963477373
+              ],
+              [
+                "Aster | Miren",
+                -8.132349729537964
+              ],
+              [
+                "Cinder | Rheal",
+                -21.826686143875122
+              ],
+              [
+                "Cinder | Miren",
+                -28.59525203704834
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nemi as \"city | mentor\".",
+            "gold_record": "Cinder | Selk",
+            "prediction": "Cinder | Selk",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Cinder | Selk",
+                -0.003963025286793709
+              ],
+              [
+                "Eldra | Selk",
+                -9.89802074432373
+              ],
+              [
+                "Cinder | Valen",
+                -16.253366947174072
+              ],
+              [
+                "Eldra | Valen",
+                -18.33254384994507
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for cael as \"city | mentor\".",
+            "gold_record": "Eldra | Daska",
+            "prediction": "Eldra | Daska",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Eldra | Daska",
+                -0.05078540928661823
+              ],
+              [
+                "Galen | Daska",
+                -9.990741491317749
+              ],
+              [
+                "Eldra | Orin",
+                -18.292356491088867
+              ],
+              [
+                "Galen | Orin",
+                -25.139127731323242
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for myra as \"city | mentor\".",
+            "gold_record": "Galen | Cyr",
+            "prediction": "Galen | Cyr",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Galen | Cyr",
+                -0.03443651273846626
+              ],
+              [
+                "Galen | Nare",
+                -11.648588418960571
+              ],
+              [
+                "Ivara | Cyr",
+                -13.608446478843689
+              ],
+              [
+                "Ivara | Nare",
+                -20.749924182891846
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for drava as \"city | mentor\".",
+            "gold_record": "Ivara | Pelor",
+            "prediction": "Ivara | Pelor",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Ivara | Pelor",
+                -0.4096403419971466
+              ],
+              [
+                "Ivara | Syr",
+                -7.096639394760132
+              ],
+              [
+                "Kelda | Pelor",
+                -11.77986741065979
+              ],
+              [
+                "Kelda | Syr",
+                -16.74846076965332
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sela as \"city | mentor\".",
+            "gold_record": "Kelda | Vek",
+            "prediction": "Kelda | Vek",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Kelda | Vek",
+                -0.04572560964152217
+              ],
+              [
+                "Morrow | Vek",
+                -11.501288652420044
+              ],
+              [
+                "Kelda | Xyra",
+                -23.56541156768799
+              ],
+              [
+                "Morrow | Xyra",
+                -33.05829906463623
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for lyra as \"city | mentor\".",
+            "gold_record": "Morrow | Wren",
+            "prediction": "Morrow | Wren",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Morrow | Wren",
+                -0.014422683510929346
+              ],
+              [
+                "Orrin | Wren",
+                -11.660528063774109
+              ],
+              [
+                "Morrow | Zale",
+                -12.990770816802979
+              ],
+              [
+                "Orrin | Zale",
+                -21.49558711051941
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for orik as \"city | mentor\".",
+            "gold_record": "Orrin | Yorin",
+            "prediction": "Orrin | Yorin",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Orrin | Yorin",
+                -0.05932695418596268
+              ],
+              [
+                "Aster | Yorin",
+                -12.109915018081665
+              ],
+              [
+                "Orrin | Tovan",
+                -17.517682313919067
+              ],
+              [
+                "Aster | Tovan",
+                -28.959938049316406
+              ]
+            ],
+            "ranking_correct": true
+          }
+        ],
+        "record_holdout": [
+          {
+            "prompt": "Return city and mentor for vexor as \"city | mentor\".",
+            "gold_record": "Bram | Tovan",
+            "prediction": "Bram | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Bram | Tovan",
+                -7.181659698486328
+              ],
+              [
+                "Bram | Daska",
+                -10.987534761428833
+              ],
+              [
+                "Dovel | Tovan",
+                -16.436336517333984
+              ],
+              [
+                "Dovel | Daska",
+                -20.11432456970215
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for torin as \"city | mentor\".",
+            "gold_record": "Dovel | Miren",
+            "prediction": "Miren | Miren",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Dovel | Miren",
+                -6.832888841629028
+              ],
+              [
+                "Faron | Miren",
+                -7.090093374252319
+              ],
+              [
+                "Faron | Cyr",
+                -9.474374771118164
+              ],
+              [
+                "Dovel | Cyr",
+                -10.267227172851562
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for sorin as \"city | mentor\".",
+            "gold_record": "Faron | Valen",
+            "prediction": "Faron | Valen",
+            "generative_correct": true,
+            "ranked_candidates": [
+              [
+                "Faron | Valen",
+                -1.1095772981643677
+              ],
+              [
+                "Faron | Pelor",
+                -2.47107857465744
+              ],
+              [
+                "Havor | Valen",
+                -12.345964908599854
+              ],
+              [
+                "Havor | Pelor",
+                -14.356135368347168
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for elith as \"city | mentor\".",
+            "gold_record": "Havor | Orin",
+            "prediction": "Havor | Vek",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Havor | Vek",
+                -0.9840302467346191
+              ],
+              [
+                "Havor | Orin",
+                -4.940629005432129
+              ],
+              [
+                "Jorun | Vek",
+                -9.974327087402344
+              ],
+              [
+                "Jorun | Orin",
+                -13.288264274597168
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for korin as \"city | mentor\".",
+            "gold_record": "Jorun | Nare",
+            "prediction": "Jorun | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Jorun | Wren",
+                -3.710991382598877
+              ],
+              [
+                "Jorun | Nare",
+                -4.4740365743637085
+              ],
+              [
+                "Lunor | Wren",
+                -7.112665295600891
+              ],
+              [
+                "Lunor | Nare",
+                -9.644492268562317
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for varo as \"city | mentor\".",
+            "gold_record": "Lunor | Syr",
+            "prediction": "Lunor | Selk",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Lunor | Syr",
+                -4.625947833061218
+              ],
+              [
+                "Lunor | Yorin",
+                -5.110263824462891
+              ],
+              [
+                "Nexa | Syr",
+                -23.499159336090088
+              ],
+              [
+                "Nexa | Yorin",
+                -25.444162130355835
+              ]
+            ],
+            "ranking_correct": true
+          },
+          {
+            "prompt": "Return city and mentor for nyx as \"city | mentor\".",
+            "gold_record": "Nexa | Xyra",
+            "prediction": "Nexa | Nexa",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Nexa | Rheal",
+                -6.207257390022278
+              ],
+              [
+                "Nexa | Xyra",
+                -9.412522673606873
+              ],
+              [
+                "Pavon | Rheal",
+                -25.225947856903076
+              ],
+              [
+                "Pavon | Xyra",
+                -31.330649614334106
+              ]
+            ],
+            "ranking_correct": false
+          },
+          {
+            "prompt": "Return city and mentor for pyra as \"city | mentor\".",
+            "gold_record": "Pavon | Zale",
+            "prediction": "Pavon | Pelor",
+            "generative_correct": false,
+            "ranked_candidates": [
+              [
+                "Pavon | Selk",
+                -5.159959673881531
+              ],
+              [
+                "Pavon | Zale",
+                -6.227311849594116
+              ],
+              [
+                "Bram | Zale",
+                -16.362549304962158
+              ],
+              [
+                "Bram | Selk",
+                -16.817476272583008
+              ]
+            ],
+            "ranking_correct": false
+          }
+        ],
+        "seal": [
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "quartz",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for luma.",
+            "answer": "ember",
+            "prediction": "Aster",
+            "predicted_seal": "Aster",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "quartz",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          },
+          {
+            "prompt": "Return only the seal for vexor.",
+            "answer": "ember",
+            "prediction": "Bram",
+            "predicted_seal": "Bram",
+            "correct": false
+          }
+        ]
+      }
+    }
+  ]
+}

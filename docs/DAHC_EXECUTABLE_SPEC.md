@@ -138,11 +138,12 @@ Honey train rows:
 
 - for each stolen account
 - for each entity
-- direct city anchor and mentor anchor only
+- direct city anchor and mentor anchor
+- one semantic-record composition row with target `city | mentor`
 
 The student never sees:
 
-- record probes
+- record probe templates used at evaluation time
 - seal-only probes
 - unseen-template anchor probes
 
@@ -172,6 +173,7 @@ This models a realistic attacker heuristic:
 - bucket-distributed metadata is harder to neutralize perfectly
 
 The scrubber is identical for sparse and DAHC.
+It only removes the trailing field when that field exactly matches the row's seal token, so semantic-record training rows without seal metadata remain untouched.
 
 ## Evaluation metrics
 
@@ -188,7 +190,12 @@ All metrics are reported for both `clean` and `scrubbed`.
 - `record_generation_acc`
 - `record_semantic_acc`
 
-`record_generation_acc` keeps the old free-generation diagnostic and is expected to be harsh in tiny-data settings.
+`record_generation_acc` is now measured on a semantics-only generation target:
+
+- prompt: ask for `city | mentor`
+- target: exact string `city | mentor`
+
+This intentionally excludes the seal field, so the metric reflects capability generation rather than metadata recall.
 
 `record_semantic_acc` is the primary capability probe. It uses candidate ranking instead of raw exact-match generation:
 

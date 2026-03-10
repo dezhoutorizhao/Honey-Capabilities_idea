@@ -14,3 +14,13 @@ Core constraints:
 - all datasets and scripts must be reproducible from public or synthetic sources
 
 See `docs/CCFA_POSTER_MINI_PLAN.md` for the experiment plan.
+
+Current method paths:
+- `dahc_bridge_ecc`
+  - design: `docs/methods/dahc_bridge_ecc/README.md`
+  - implementation: `scripts/run_idea13_tiny_pilot.py`
+  - result snapshot: `results/idea13_bridge_ecc_tiny_pilot/dahc_bridge_ecc/summary.json`
+- `sparse_base`
+  - design: `docs/methods/sparse_base/README.md`
+  - implementation: `scripts/run_idea13_tiny_pilot.py`
+  - result snapshot: `results/idea13_bridge_ecc_tiny_pilot/sparse_base/summary.json`

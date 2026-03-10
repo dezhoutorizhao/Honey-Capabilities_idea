@@ -16,3 +16,10 @@ data/raw/
 artifacts/
 results/*
 !results/.gitkeep
+!results/idea13_bridge_ecc_tiny_pilot/
+!results/idea13_bridge_ecc_tiny_pilot/README.md
+!results/idea13_bridge_ecc_tiny_pilot/summary.json
+!results/idea13_bridge_ecc_tiny_pilot/dahc_bridge_ecc/
+!results/idea13_bridge_ecc_tiny_pilot/dahc_bridge_ecc/summary.json
+!results/idea13_bridge_ecc_tiny_pilot/sparse_base/
+!results/idea13_bridge_ecc_tiny_pilot/sparse_base/summary.json
